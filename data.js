@@ -1,12 +1,22 @@
 // ========== HR信息日报 - 自动更新数据 ==========
-// 最后更新: 2026-12-03 00:20:40
-// 文章总数: 420
+// 最后更新: 2026-12-03 12:46:50
+// 文章总数: 421
 
 const dailyResearchData = [
     {
-        "date": "2026-12-02",
-        "weekday": "星期二",
+        "date": "2026-12-03",
+        "weekday": "星期三",
         "articles": [
+            {
+                "id": 2187,
+                "title": "Beyond resistance: an integrated psychological organizational model of employee response to digital transformation",
+                "topic": "employee-relations",
+                "topicLabel": "员工关系",
+                "summary": "本研究关注员工关系与工作体验，对提升员工敬业度和组织承诺具有实践意义。",
+                "source": "Nature",
+                "authors": "Junyan ZhaoKhadija TahirMuhammad Farrukh Shahzad",
+                "link": "https://www.nature.com/articles/s41598-026-70456-y"
+            },
             {
                 "id": 1536,
                 "title": "Dancing with AI: how human-AI interaction affects employee task performance",
