@@ -1,12 +1,32 @@
 // ========== HR信息日报 - 自动更新数据 ==========
-// 最后更新: 2026-12-04 03:06:14
-// 文章总数: 421
+// 最后更新: 2026-12-04 19:20:16
+// 文章总数: 423
 
 const dailyResearchData = [
     {
-        "date": "2026-12-03",
-        "weekday": "星期三",
+        "date": "2026-12-04",
+        "weekday": "星期四",
         "articles": [
+            {
+                "id": 2198,
+                "title": "The role of workplace managers in protecting and promoting employee mental health",
+                "topic": "employee-relations",
+                "topicLabel": "员工关系",
+                "summary": "本研究关注员工关系与工作体验，对提升员工敬业度和组织承诺具有实践意义。",
+                "source": "Nature",
+                "authors": "Leslie B. Hammer",
+                "link": "https://www.nature.com/articles/s44220-024-00308-z"
+            },
+            {
+                "id": 2197,
+                "title": "Fairness-constrained explainable machine learning with differentially private federated training for employee attrition prediction in civil engineering and law",
+                "topic": "training",
+                "topicLabel": "培训与发展",
+                "summary": "本文聚焦于员工培训与职业发展话题，研究发现对组织学习和人才成长具有重要参考价值。",
+                "source": "Nature",
+                "authors": "Rashmi KumariSuresh PratapPerumal Asaithambi",
+                "link": "https://www.nature.com/articles/s41598-026-71406-4"
+            },
             {
                 "id": 2187,
                 "title": "Beyond resistance: an integrated psychological organizational model of employee response to digital transformation",
@@ -18,6 +38,16 @@ const dailyResearchData = [
                 "link": "https://www.nature.com/articles/s41598-026-70456-y"
             },
             {
+                "id": 1615,
+                "title": "Corporate social responsibility and organizational performance: practices and future research agenda from a twenty-year review",
+                "topic": "performance",
+                "topicLabel": "绩效管理",
+                "summary": "本研究围绕绩效管理与评估展开，为企业优化绩效管理体系提供了实证依据。",
+                "source": "Nature",
+                "authors": "Hongjiang PuQian Zhang",
+                "link": "https://www.nature.com/articles/s41599-026-08802-8"
+            },
+            {
                 "id": 1536,
                 "title": "Dancing with AI: how human-AI interaction affects employee task performance",
                 "topic": "performance",
@@ -26,6 +56,16 @@ const dailyResearchData = [
                 "source": "Nature",
                 "authors": "Yepeng WuYuanyuan JiaoYujie Liang",
                 "link": "https://www.nature.com/articles/s41599-026-09043-5"
+            },
+            {
+                "id": 826,
+                "title": "From servant leadership to organizational citizenship behavior: A theoretically grounded moderated mediation framework for Chinese private enterprises",
+                "topic": "organizational-behavior",
+                "topicLabel": "组织行为学",
+                "summary": "研究围绕组织行为与领导力展开，为理解团队协作和组织文化提供了新视角。",
+                "source": "Nature",
+                "authors": "Jin LuMohammad FalahatPhaik Kin Cheah",
+                "link": "https://www.nature.com/articles/s41599-024-03751-6"
             },
             {
                 "id": 650,
@@ -60,22 +100,6 @@ const dailyResearchData = [
         ]
     },
     {
-        "date": "2026-11-23",
-        "weekday": "星期日",
-        "articles": [
-            {
-                "id": 826,
-                "title": "From servant leadership to organizational citizenship behavior: A theoretically grounded moderated mediation framework for Chinese private enterprises",
-                "topic": "organizational-behavior",
-                "topicLabel": "组织行为学",
-                "summary": "研究围绕组织行为与领导力展开，为理解团队协作和组织文化提供了新视角。",
-                "source": "Nature",
-                "authors": "Jin LuMohammad FalahatPhaik Kin Cheah",
-                "link": "https://www.nature.com/articles/s41599-024-03751-6"
-            }
-        ]
-    },
-    {
         "date": "2026-11-01",
         "weekday": "星期六",
         "articles": [
@@ -88,22 +112,6 @@ const dailyResearchData = [
                 "source": "Nature",
                 "authors": "Zihe ZhuGuangsen WeiSihui Yu",
                 "link": "https://www.nature.com/articles/s41598-026-76297-z"
-            }
-        ]
-    },
-    {
-        "date": "2026-10-03",
-        "weekday": "星期五",
-        "articles": [
-            {
-                "id": 1615,
-                "title": "Corporate social responsibility and organizational performance: practices and future research agenda from a twenty-year review",
-                "topic": "performance",
-                "topicLabel": "绩效管理",
-                "summary": "本研究围绕绩效管理与评估展开，为企业优化绩效管理体系提供了实证依据。",
-                "source": "Nature",
-                "authors": "Hongjiang PuQian Zhang",
-                "link": "https://www.nature.com/articles/s41599-026-08802-8"
             }
         ]
     },
