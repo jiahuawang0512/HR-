@@ -1,5 +1,5 @@
 // ========== HR信息日报 - 自动更新数据 ==========
-// 最后更新: 2026-12-12 03:35:05
+// 最后更新: 2026-12-12 16:49:50
 // 文章总数: 423
 
 const dailyResearchData = [
@@ -26,6 +26,16 @@ const dailyResearchData = [
                 "source": "Nature",
                 "authors": "Yepeng WuYuanyuan JiaoYujie Liang",
                 "link": "https://www.nature.com/articles/s41599-026-09043-5"
+            },
+            {
+                "id": 826,
+                "title": "From servant leadership to organizational citizenship behavior: A theoretically grounded moderated mediation framework for Chinese private enterprises",
+                "topic": "organizational-behavior",
+                "topicLabel": "组织行为学",
+                "summary": "研究围绕组织行为与领导力展开，为理解团队协作和组织文化提供了新视角。",
+                "source": "Nature",
+                "authors": "Jin LuMohammad FalahatPhaik Kin Cheah",
+                "link": "https://www.nature.com/articles/s41599-024-03751-6"
             },
             {
                 "id": 650,
@@ -92,16 +102,6 @@ const dailyResearchData = [
                 "source": "Nature",
                 "authors": "Hongjiang PuQian Zhang",
                 "link": "https://www.nature.com/articles/s41599-026-08802-8"
-            },
-            {
-                "id": 826,
-                "title": "From servant leadership to organizational citizenship behavior: A theoretically grounded moderated mediation framework for Chinese private enterprises",
-                "topic": "organizational-behavior",
-                "topicLabel": "组织行为学",
-                "summary": "研究围绕组织行为与领导力展开，为理解团队协作和组织文化提供了新视角。",
-                "source": "Nature",
-                "authors": "Jin LuMohammad FalahatPhaik Kin Cheah",
-                "link": "https://www.nature.com/articles/s41599-024-03751-6"
             }
         ]
     },
