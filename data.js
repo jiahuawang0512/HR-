@@ -1,12 +1,22 @@
 // ========== HR信息日报 - 自动更新数据 ==========
-// 最后更新: 2026-12-22 17:38:11
-// 文章总数: 423
+// 最后更新: 2026-12-23 08:43:11
+// 文章总数: 424
 
 const dailyResearchData = [
     {
-        "date": "2026-12-22",
-        "weekday": "星期一",
+        "date": "2026-12-23",
+        "weekday": "星期二",
         "articles": [
+            {
+                "id": 2385,
+                "title": "Activating the link between high-performance work systems and employee performance: person-organization fit as a mediator",
+                "topic": "performance",
+                "topicLabel": "绩效管理",
+                "summary": "本研究围绕绩效管理与评估展开，为企业优化绩效管理体系提供了实证依据。",
+                "source": "Nature",
+                "authors": "Changfang CaoYouyan DaiXinchen Wang",
+                "link": "https://www.nature.com/articles/s41599-026-10411-4"
+            },
             {
                 "id": 2187,
                 "title": "Beyond resistance: an integrated psychological organizational model of employee response to digital transformation",
